@@ -1,0 +1,23 @@
+# Created by Dark Bug Hunter 🕶️
+print("--- Dark Bug Hunter Calculator ---")
+
+num1 = float(input("First number enter pannu: "))
+num2 = float(input("Second number enter pannu: "))
+
+print("1. Add")
+print("2. Subtract")
+print("3. Multiply")
+print("4. Divide")
+
+choice = input("Un choice (1/2/3/4): ")
+
+if choice == '1':
+    print("Answer:", num1 + num2)
+elif choice == '2':
+    print("Answer:", num1 - num2)
+elif choice == '3':
+    print("Answer:", num1 * num2)
+elif choice == '4':
+    print("Answer:", num1 / num2)
+else:
+    print("Wrong choice da!")
